@@ -15,7 +15,6 @@ domain and record we set up. No black boxes and no lock-in.
 
 - Website: [visualstate.studio](https://visualstate.studio)
 - Our work: [visualstate.studio/work](https://visualstate.studio/work)
-- Guides for business owners: [visualstate.studio/insights](https://visualstate.studio/insights)
 - Book a 30 minute Operations Review: [visualstate.studio/book](https://visualstate.studio/book)
 - LinkedIn: [Visual State Studio](https://www.linkedin.com/company/visual-state-studio)
 
