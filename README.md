@@ -1,23 +1,39 @@
 # Visual State Studio
 
-One team for AI, software, websites, content and marketing.
+Visual State Studio is a Melbourne studio for video production, commercial photography, web design, marketing and branding.
 
-We build the systems behind Melbourne's well-run local businesses: AI and
-automation that handle the routine work inside rules the owner approves,
-custom software that shows the whole business in one place, and the
-websites, photography, video and marketing that fill the pipeline.
+We film and photograph your projects, people and products, and we design and build the website they live on. Filming, photography, design and development all happen in house, so the people you brief are the people who do the work.
 
-Everything ships the controlled way. Workflows are tested before they go
-live, a person approves what matters, and clients own every account,
-domain and record we set up. No black boxes and no lock-in.
+## What we make
+
+- Video production
+- Commercial photography
+- Web design
+- Marketing: content creation, social media management and SEO
+- Branding
+
+## Who we work with
+
+Most of our work is for businesses that need to show real work to win the next job.
+
+- Trades and builders: Enchanted Pools, Louva, HR Homestyle Projects.
+- Hospitality: Circa 1884, Clover Cottage, Paradise Valley Hotel, The Recreation.
+- Professional services: Mocha Finance.
+- Care and community: MyDSP.
+- Automotive: Xotic Customs, Wangan Performance.
+- Products and online stores: 444racingco, Bruno Bites.
+
+## How it works
+
+Send a short brief or call the studio. We recommend how much time to book and send you a quote. The same in-house team films, photographs, designs and builds. Edited photos arrive in 7 to 10 days and most films in 14 days, ready for your website, social media and print.
+
+Book a single shoot or plan regular visits. Sending a request doesn’t hold a date or commit you to anything.
+
+The studio is run by Joseph de Silva and Aleece Sorraghan. We’re based in Narre Warren South and work across Victoria.
 
 ## Find us
 
 - Website: [visualstate.studio](https://visualstate.studio)
 - Our work: [visualstate.studio/work](https://visualstate.studio/work)
-- Book a 30 minute Operations Review: [visualstate.studio/book](https://visualstate.studio/book)
+- Request a quote: [visualstate.studio/book](https://visualstate.studio/book)
 - LinkedIn: [Visual State Studio](https://www.linkedin.com/company/visual-state-studio)
-
-Founded by Joseph de Silva and Aleece Sorraghan. Based in South East
-Melbourne, working with 24+ local businesses across trades, hospitality
-and local services.
